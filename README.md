@@ -3,6 +3,8 @@
 <p align="center"><strong>Your Telegram, ready for agents.</strong><br>
 A Telegram toolkit with portable agent skills, an MCP server and a CLI.</p>
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-starsinc1708-teleloom-f16b4052/badge.svg)](https://www.tensorblock.co/mcp/servers/github-starsinc1708-teleloom-f16b4052)
+
 <p align="center">
 <a href="https://github.com/starsinc1708/teleloom/releases"><img alt="Release" src="https://img.shields.io/github/v/release/starsinc1708/teleloom"></a>
 <a href="LICENSE"><img alt="MIT license" src="https://img.shields.io/badge/license-MIT-22c55e"></a>

@@ -2,6 +2,8 @@
 
 # Teleloom
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-starsinc1708-teleloom-f16b4052/badge.svg)](https://www.tensorblock.co/mcp/servers/github-starsinc1708-teleloom-f16b4052)
+
 **Telegram для ваших агентов.** Набор Telegram-инструментов, шесть portable agent
 skills, MCP-сервер и CLI. [English](README.md).
 
